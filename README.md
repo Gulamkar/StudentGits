@@ -1,0 +1,2 @@
+# StudentGits
+Simple git practice
